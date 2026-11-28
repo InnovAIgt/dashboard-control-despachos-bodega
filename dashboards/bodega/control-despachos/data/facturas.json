@@ -24945,7 +24945,7 @@
       "numeroFactura": "9073460",
       "fechaEmision": "2026-11-27",
       "fechaDespacho": "2026-11-27",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL003302",
       "nombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
       "totalFactura": 0,
@@ -24956,7 +24956,7 @@
           "NumeroFactura": 9073460,
           "FechaEmision": "2026-11-27T00:00:00",
           "FechaDespacho": "2026-11-27T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL003302",
           "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
           "tipoFactura": "Pendiente de entrega",
@@ -26688,8 +26688,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-11-28T10:52:35.330Z",
-    "ultimoIntento": "2026-11-28T10:52:35.330Z",
+    "ultimoExito": "2026-11-28T18:32:57.409Z",
+    "ultimoIntento": "2026-11-28T18:32:57.409Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
