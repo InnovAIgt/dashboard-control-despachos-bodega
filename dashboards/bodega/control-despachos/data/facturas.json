@@ -15963,7 +15963,7 @@
       "numeroFactura": "1026259",
       "fechaEmision": "2026-11-12",
       "fechaDespacho": "2026-12-12",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000997",
       "nombreCliente": "GRUPO DISCORSA, SOCIEDAD ANÓNIMA",
       "totalFactura": 0,
@@ -15974,10 +15974,10 @@
           "NumeroFactura": 1026259,
           "FechaEmision": "2026-11-12T00:00:00",
           "FechaDespacho": "2026-12-12T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000997",
           "NombreCliente": "GRUPO DISCORSA, SOCIEDAD ANÓNIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16477,6 +16477,114 @@
           "Precio": 80.36,
           "Descuento": 0,
           "TotalLinea": 80.36
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026289",
+      "fechaEmision": "2026-11-30",
+      "fechaDespacho": "2026-12-30",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000673",
+      "nombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33261,
+      "registrosApi": [
+        {
+          "DocEntry": 33261,
+          "NumeroFactura": 1026289,
+          "FechaEmision": "2026-11-30T00:00:00",
+          "FechaDespacho": "2026-12-30T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000673",
+          "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "3-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (REFURBISHED)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "3-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (REFURBISHED)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026291",
+      "fechaEmision": "2026-11-30",
+      "fechaDespacho": "2026-12-30",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001142",
+      "nombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
+      "totalFactura": 0,
+      "docEntry": 33263,
+      "registrosApi": [
+        {
+          "DocEntry": 33263,
+          "NumeroFactura": 1026291,
+          "FechaEmision": "2026-11-30T00:00:00",
+          "FechaDespacho": "2026-12-30T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001142",
+          "NombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-500005",
+              "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+              "Cantidad": 37,
+              "Precio": 116.0714,
+              "Descuento": 0,
+              "TotalLinea": 4294.64
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-500005",
+          "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+          "Cantidad": 37,
+          "Precio": 116.0714,
+          "Descuento": 0,
+          "TotalLinea": 4294.64
         }
       ]
     },
@@ -24896,7 +25004,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL003039",
           "NombreCliente": "ARRUE DUARTE KEVIN ANTONIO",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -24959,7 +25067,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL003302",
           "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -26688,8 +26796,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-11-30T12:45:18.138Z",
-    "ultimoIntento": "2026-11-30T12:45:18.138Z",
+    "ultimoExito": "2026-12-01T03:14:40.685Z",
+    "ultimoIntento": "2026-12-01T03:14:40.685Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
