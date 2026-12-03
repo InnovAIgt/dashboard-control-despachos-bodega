@@ -16193,7 +16193,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL000678",
           "NombreCliente": "VISION PANORAMICA, S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16256,7 +16256,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000928",
           "NombreCliente": "SHELTER PROTECCION, S.A.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16301,7 +16301,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000814",
           "NombreCliente": "ALFA SECURITY, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16364,7 +16364,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001142",
           "NombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16409,7 +16409,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000763",
           "NombreCliente": "CAPITAL HUMANO SOCIAL, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16454,7 +16454,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000608",
           "NombreCliente": "CORPORACION DE ORGANIZACIONES Y PROYECTOS DE SEGURIDAD S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16499,7 +16499,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000673",
           "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16562,7 +16562,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001142",
           "NombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16585,6 +16585,51 @@
           "Precio": 116.0714,
           "Descuento": 0,
           "TotalLinea": 4294.64
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026560",
+      "fechaEmision": "2026-12-03",
+      "fechaDespacho": "2026-12-30",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000844",
+      "nombreCliente": "ALEX LEONEL HERRERA ESCOBAR",
+      "totalFactura": 0,
+      "docEntry": 33532,
+      "registrosApi": [
+        {
+          "DocEntry": 33532,
+          "NumeroFactura": 1026560,
+          "FechaEmision": "2026-12-03T00:00:00",
+          "FechaDespacho": "2026-12-30T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000844",
+          "NombreCliente": "ALEX LEONEL HERRERA ESCOBAR",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-500003",
+              "Descripcion": "HANDSFREE PLUG TIPO K (DOS PINES) - OREJERA",
+              "Cantidad": 1,
+              "Precio": 116.0714,
+              "Descuento": 0,
+              "TotalLinea": 116.07
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-500003",
+          "Descripcion": "HANDSFREE PLUG TIPO K (DOS PINES) - OREJERA",
+          "Cantidad": 1,
+          "Precio": 116.0714,
+          "Descuento": 0,
+          "TotalLinea": 116.07
         }
       ]
     },
@@ -24990,7 +25035,7 @@
       "numeroFactura": "9073458",
       "fechaEmision": "2026-11-25",
       "fechaDespacho": "2026-11-25",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL003039",
       "nombreCliente": "ARRUE DUARTE KEVIN ANTONIO",
       "totalFactura": 0,
@@ -25001,7 +25046,7 @@
           "NumeroFactura": 9073458,
           "FechaEmision": "2026-11-25T00:00:00",
           "FechaDespacho": "2026-11-25T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL003039",
           "NombreCliente": "ARRUE DUARTE KEVIN ANTONIO",
           "tipoFactura": "Entrega completada",
@@ -26796,8 +26841,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-02T16:46:09.019Z",
-    "ultimoIntento": "2026-12-02T16:46:09.019Z",
+    "ultimoExito": "2026-12-03T18:30:07.534Z",
+    "ultimoIntento": "2026-12-03T18:30:07.534Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
