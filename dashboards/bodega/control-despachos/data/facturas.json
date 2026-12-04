@@ -23937,7 +23937,7 @@
       "numeroFactura": "9072458",
       "fechaEmision": "2026-07-31",
       "fechaDespacho": "2026-07-31",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL003558",
       "nombreCliente": "HQS INVERSIONES, SOCIEDAD ANONIMA DE CAPITAL VARIABLE",
       "totalFactura": 0,
@@ -23948,10 +23948,10 @@
           "NumeroFactura": 9072458,
           "FechaEmision": "2026-07-31T00:00:00",
           "FechaDespacho": "2026-07-31T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL003558",
           "NombreCliente": "HQS INVERSIONES, SOCIEDAD ANONIMA DE CAPITAL VARIABLE",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -26841,8 +26841,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-04T09:47:09.001Z",
-    "ultimoIntento": "2026-12-04T09:47:09.001Z",
+    "ultimoExito": "2026-12-04T18:25:44.479Z",
+    "ultimoIntento": "2026-12-04T18:25:44.479Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
