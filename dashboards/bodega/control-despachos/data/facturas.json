@@ -16635,6 +16635,69 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026610",
+      "fechaEmision": "2026-12-07",
+      "fechaDespacho": "2026-12-07",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000610",
+      "nombreCliente": "EMPRESA MUNICIPAL DE TRANSPORTE DE LA CIUDAD DE GUATEMALA",
+      "totalFactura": 0,
+      "docEntry": 33582,
+      "registrosApi": [
+        {
+          "DocEntry": 33582,
+          "NumeroFactura": 1026610,
+          "FechaEmision": "2026-12-07T00:00:00",
+          "FechaDespacho": "2026-12-07T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000610",
+          "NombreCliente": "EMPRESA MUNICIPAL DE TRANSPORTE DE LA CIUDAD DE GUATEMALA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 178.5714,
+              "Descuento": 0,
+              "TotalLinea": 178.57
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 178.5714,
+          "Descuento": 0,
+          "TotalLinea": 178.57
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -25140,6 +25203,96 @@
     },
     {
       "pais": "SV",
+      "numeroFactura": "9073750",
+      "fechaEmision": "2026-12-07",
+      "fechaDespacho": "2028-06-30",
+      "estatus": "Abierta",
+      "codigoCliente": "CL003302",
+      "nombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
+      "totalFactura": 0,
+      "docEntry": 49458,
+      "registrosApi": [
+        {
+          "DocEntry": 49458,
+          "NumeroFactura": 9073750,
+          "FechaEmision": "2026-12-07T00:00:00",
+          "FechaDespacho": "2028-06-30T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL003302",
+          "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800044",
+              "Descripcion": "EQUIPO TAC-3 10W SC (NUEVO)",
+              "Cantidad": 5,
+              "Precio": 50,
+              "Descuento": 0,
+              "TotalLinea": 250
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800044",
+          "Descripcion": "EQUIPO TAC-3 10W SC (NUEVO)",
+          "Cantidad": 5,
+          "Precio": 50,
+          "Descuento": 0,
+          "TotalLinea": 250
+        }
+      ]
+    },
+    {
+      "pais": "SV",
+      "numeroFactura": "9073751",
+      "fechaEmision": "2026-12-07",
+      "fechaDespacho": "2028-06-30",
+      "estatus": "Abierta",
+      "codigoCliente": "CL003302",
+      "nombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
+      "totalFactura": 0,
+      "docEntry": 49459,
+      "registrosApi": [
+        {
+          "DocEntry": 49459,
+          "NumeroFactura": 9073751,
+          "FechaEmision": "2026-12-07T00:00:00",
+          "FechaDespacho": "2028-06-30T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL003302",
+          "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800044",
+              "Descripcion": "EQUIPO TAC-3 10W SC (NUEVO)",
+              "Cantidad": 6,
+              "Precio": 50,
+              "Descuento": 0,
+              "TotalLinea": 300
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800044",
+          "Descripcion": "EQUIPO TAC-3 10W SC (NUEVO)",
+          "Cantidad": 6,
+          "Precio": 50,
+          "Descuento": 0,
+          "TotalLinea": 300
+        }
+      ]
+    },
+    {
+      "pais": "SV",
       "numeroFactura": "9080082",
       "fechaEmision": "2026-01-08",
       "fechaDespacho": "2026-01-08",
@@ -26841,8 +26994,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-07T12:09:41.876Z",
-    "ultimoIntento": "2026-12-07T12:09:41.876Z",
+    "ultimoExito": "2026-12-08T01:54:54.072Z",
+    "ultimoIntento": "2026-12-08T01:54:54.072Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
