@@ -16652,7 +16652,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL000610",
           "NombreCliente": "EMPRESA MUNICIPAL DE TRANSPORTE DE LA CIUDAD DE GUATEMALA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16760,7 +16760,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL000675",
           "NombreCliente": "SERVICIO DE TRANSPORTE UNIBUS SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16792,6 +16792,159 @@
           "Precio": 223.2142,
           "Descuento": 0,
           "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026617",
+      "fechaEmision": "2026-12-09",
+      "fechaDespacho": "2027-01-09",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001182",
+      "nombreCliente": "LOS PARQUES SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33589,
+      "registrosApi": [
+        {
+          "DocEntry": 33589,
+          "NumeroFactura": 1026617,
+          "FechaEmision": "2026-12-09T00:00:00",
+          "FechaDespacho": "2027-01-09T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001182",
+          "NombreCliente": "LOS PARQUES SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-500005",
+              "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+              "Cantidad": 5,
+              "Precio": 116.0714,
+              "Descuento": 0,
+              "TotalLinea": 580.36
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-500005",
+          "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+          "Cantidad": 5,
+          "Precio": 116.0714,
+          "Descuento": 0,
+          "TotalLinea": 580.36
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026618",
+      "fechaEmision": "2026-12-09",
+      "fechaDespacho": "2027-01-09",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001030",
+      "nombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33590,
+      "registrosApi": [
+        {
+          "DocEntry": 33590,
+          "NumeroFactura": 1026618,
+          "FechaEmision": "2026-12-09T00:00:00",
+          "FechaDespacho": "2027-01-09T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001030",
+          "NombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800004",
+              "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 982.1428,
+              "Descuento": 0,
+              "TotalLinea": 982.14
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800004",
+          "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 982.1428,
+          "Descuento": 0,
+          "TotalLinea": 982.14
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026619",
+      "fechaEmision": "2026-12-09",
+      "fechaDespacho": "2027-01-09",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001030",
+      "nombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33591,
+      "registrosApi": [
+        {
+          "DocEntry": 33591,
+          "NumeroFactura": 1026619,
+          "FechaEmision": "2026-12-09T00:00:00",
+          "FechaDespacho": "2027-01-09T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001030",
+          "NombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800004",
+              "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 982.1428,
+              "Descuento": 0,
+              "TotalLinea": 982.14
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800004",
+          "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 982.1428,
+          "Descuento": 0,
+          "TotalLinea": 982.14
         },
         {
           "Linea": 1,
@@ -27102,8 +27255,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-09T07:58:50.875Z",
-    "ultimoIntento": "2026-12-09T07:58:50.875Z",
+    "ultimoExito": "2026-12-09T23:09:41.693Z",
+    "ultimoIntento": "2026-12-09T23:09:41.693Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
