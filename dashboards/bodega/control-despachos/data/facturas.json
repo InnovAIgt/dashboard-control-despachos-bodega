@@ -16959,6 +16959,96 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026625",
+      "fechaEmision": "2026-12-11",
+      "fechaDespacho": "2027-01-11",
+      "estatus": "Cerrada",
+      "codigoCliente": "CL001160",
+      "nombreCliente": "PUENTE NUEVO, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33597,
+      "registrosApi": [
+        {
+          "DocEntry": 33597,
+          "NumeroFactura": 1026625,
+          "FechaEmision": "2026-12-11T00:00:00",
+          "FechaDespacho": "2027-01-11T00:00:00",
+          "Estatus": "Cerrada",
+          "CodigoCliente": "CL001160",
+          "NombreCliente": "PUENTE NUEVO, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-130001",
+              "Descripcion": "BATERIA TSP-2 V1 3G (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 151.7857,
+              "Descuento": 0,
+              "TotalLinea": 151.79
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-130001",
+          "Descripcion": "BATERIA TSP-2 V1 3G (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 151.7857,
+          "Descuento": 0,
+          "TotalLinea": 151.79
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026626",
+      "fechaEmision": "2026-12-11",
+      "fechaDespacho": "2026-12-11",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000678",
+      "nombreCliente": "VISION PANORAMICA, S.A",
+      "totalFactura": 0,
+      "docEntry": 33598,
+      "registrosApi": [
+        {
+          "DocEntry": 33598,
+          "NumeroFactura": 1026626,
+          "FechaEmision": "2026-12-11T00:00:00",
+          "FechaDespacho": "2026-12-11T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000678",
+          "NombreCliente": "VISION PANORAMICA, S.A",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-310006",
+              "Descripcion": "MICROFONO TCR-200 T/PERA (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 133.9285,
+              "Descuento": 0,
+              "TotalLinea": 133.93
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-310006",
+          "Descripcion": "MICROFONO TCR-200 T/PERA (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 133.9285,
+          "Descuento": 0,
+          "TotalLinea": 133.93
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -27255,8 +27345,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-11T04:26:47.641Z",
-    "ultimoIntento": "2026-12-11T04:26:47.641Z",
+    "ultimoExito": "2026-12-11T21:12:25.789Z",
+    "ultimoIntento": "2026-12-11T21:12:25.789Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
