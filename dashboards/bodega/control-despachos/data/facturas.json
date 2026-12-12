@@ -16823,7 +16823,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001182",
           "NombreCliente": "LOS PARQUES SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17044,6 +17044,51 @@
           "Precio": 133.9285,
           "Descuento": 0,
           "TotalLinea": 133.93
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026627",
+      "fechaEmision": "2026-12-11",
+      "fechaDespacho": "2026-12-11",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000071",
+      "nombreCliente": "VICLASA, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33599,
+      "registrosApi": [
+        {
+          "DocEntry": 33599,
+          "NumeroFactura": 1026627,
+          "FechaEmision": "2026-12-11T00:00:00",
+          "FechaDespacho": "2026-12-11T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000071",
+          "NombreCliente": "VICLASA, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-4300001",
+              "Descripcion": "TOCKEN CIRCULAR NFC TAG",
+              "Cantidad": 20,
+              "Precio": 17.8571,
+              "Descuento": 0,
+              "TotalLinea": 357.14
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-4300001",
+          "Descripcion": "TOCKEN CIRCULAR NFC TAG",
+          "Cantidad": 20,
+          "Precio": 17.8571,
+          "Descuento": 0,
+          "TotalLinea": 357.14
         }
       ]
     },
@@ -25644,6 +25689,51 @@
     },
     {
       "pais": "SV",
+      "numeroFactura": "9073755",
+      "fechaEmision": "2026-12-11",
+      "fechaDespacho": "2026-12-11",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000375",
+      "nombreCliente": "CLUB SALINITAS, S.A. DE C.V.",
+      "totalFactura": 0,
+      "docEntry": 49475,
+      "registrosApi": [
+        {
+          "DocEntry": 49475,
+          "NumeroFactura": 9073755,
+          "FechaEmision": "2026-12-11T00:00:00",
+          "FechaDespacho": "2026-12-11T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000375",
+          "NombreCliente": "CLUB SALINITAS, S.A. DE C.V.",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "N-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL M2M (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 5,
+              "Descuento": 0,
+              "TotalLinea": 5
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "N-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL M2M (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 5,
+          "Descuento": 0,
+          "TotalLinea": 5
+        }
+      ]
+    },
+    {
+      "pais": "SV",
       "numeroFactura": "9080082",
       "fechaEmision": "2026-01-08",
       "fechaDespacho": "2026-01-08",
@@ -27345,8 +27435,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-11T21:12:25.789Z",
-    "ultimoIntento": "2026-12-11T21:12:25.789Z",
+    "ultimoExito": "2026-12-12T11:04:01.688Z",
+    "ultimoIntento": "2026-12-12T11:04:01.688Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
