@@ -16854,7 +16854,7 @@
       "numeroFactura": "1026618",
       "fechaEmision": "2026-12-09",
       "fechaDespacho": "2027-01-09",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL001030",
       "nombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -16865,10 +16865,10 @@
           "NumeroFactura": 1026618,
           "FechaEmision": "2026-12-09T00:00:00",
           "FechaDespacho": "2027-01-09T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL001030",
           "NombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -25787,7 +25787,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL003302",
           "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -27606,8 +27606,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-15T02:50:07.172Z",
-    "ultimoIntento": "2026-12-15T02:50:07.172Z",
+    "ultimoExito": "2026-12-15T22:14:43.055Z",
+    "ultimoIntento": "2026-12-15T22:14:43.055Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
