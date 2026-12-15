@@ -15720,7 +15720,7 @@
       "numeroFactura": "1026252",
       "fechaEmision": "2026-11-11",
       "fechaDespacho": "2026-11-11",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000045",
       "nombreCliente": "WACKENHUT DE GUATEMALA, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -15731,7 +15731,7 @@
           "NumeroFactura": 1026252,
           "FechaEmision": "2026-11-11T00:00:00",
           "FechaDespacho": "2026-11-11T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000045",
           "NombreCliente": "WACKENHUT DE GUATEMALA, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -16913,7 +16913,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001030",
           "NombreCliente": "COMPAÑIA DE INVESTIGACION PROTECCION Y SEGURIDAD, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -16976,7 +16976,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL001160",
           "NombreCliente": "PUENTE NUEVO, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17007,7 +17007,7 @@
       "numeroFactura": "1026626",
       "fechaEmision": "2026-12-11",
       "fechaDespacho": "2026-12-11",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000678",
       "nombreCliente": "VISION PANORAMICA, S.A",
       "totalFactura": 0,
@@ -17018,10 +17018,10 @@
           "NumeroFactura": 1026626,
           "FechaEmision": "2026-12-11T00:00:00",
           "FechaDespacho": "2026-12-11T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000678",
           "NombreCliente": "VISION PANORAMICA, S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17066,7 +17066,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000071",
           "NombreCliente": "VICLASA, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17089,6 +17089,177 @@
           "Precio": 17.8571,
           "Descuento": 0,
           "TotalLinea": 357.14
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026632",
+      "fechaEmision": "2026-12-14",
+      "fechaDespacho": "2027-01-14",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001123",
+      "nombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33604,
+      "registrosApi": [
+        {
+          "DocEntry": 33604,
+          "NumeroFactura": 1026632,
+          "FechaEmision": "2026-12-14T00:00:00",
+          "FechaDespacho": "2027-01-14T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001123",
+          "NombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800004",
+              "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 1316.9642,
+              "Descuento": 0,
+              "TotalLinea": 1316.96
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800004",
+          "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 1316.9642,
+          "Descuento": 0,
+          "TotalLinea": 1316.96
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026633",
+      "fechaEmision": "2026-12-14",
+      "fechaDespacho": "2026-12-14",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000678",
+      "nombreCliente": "VISION PANORAMICA, S.A",
+      "totalFactura": 0,
+      "docEntry": 33605,
+      "registrosApi": [
+        {
+          "DocEntry": 33605,
+          "NumeroFactura": 1026633,
+          "FechaEmision": "2026-12-14T00:00:00",
+          "FechaDespacho": "2026-12-14T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000678",
+          "NombreCliente": "VISION PANORAMICA, S.A",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800015",
+              "Descripcion": "EQUIPO TSP2-V2 4G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800015",
+          "Descripcion": "EQUIPO TSP2-V2 4G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026634",
+      "fechaEmision": "2026-12-14",
+      "fechaDespacho": "2026-12-28",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000158",
+      "nombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33606,
+      "registrosApi": [
+        {
+          "DocEntry": 33606,
+          "NumeroFactura": 1026634,
+          "FechaEmision": "2026-12-14T00:00:00",
+          "FechaDespacho": "2026-12-28T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000158",
+          "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-110001",
+              "Descripcion": "CARGADOR DE PARED TSP-2 V1 3G (NUEVO)",
+              "Cantidad": 58,
+              "Precio": 18.0178,
+              "Descuento": 0,
+              "TotalLinea": 1045.03
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-110001",
+          "Descripcion": "CARGADOR DE PARED TSP-2 V1 3G (NUEVO)",
+          "Cantidad": 58,
+          "Precio": 18.0178,
+          "Descuento": 0,
+          "TotalLinea": 1045.03
         }
       ]
     },
@@ -25661,7 +25832,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL003302",
           "NombreCliente": "PROTECCION INTEGRAL DE EL SALVADOR, S.A. DE C.V.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -25706,7 +25877,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000375",
           "NombreCliente": "CLUB SALINITAS, S.A. DE C.V.",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -27435,8 +27606,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-14T06:46:01.437Z",
-    "ultimoIntento": "2026-12-14T06:46:01.437Z",
+    "ultimoExito": "2026-12-15T02:50:07.172Z",
+    "ultimoIntento": "2026-12-15T02:50:07.172Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
