@@ -17265,6 +17265,132 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026642",
+      "fechaEmision": "2026-12-15",
+      "fechaDespacho": "2026-12-15",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000673",
+      "nombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33614,
+      "registrosApi": [
+        {
+          "DocEntry": 33614,
+          "NumeroFactura": 1026642,
+          "FechaEmision": "2026-12-15T00:00:00",
+          "FechaDespacho": "2026-12-15T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000673",
+          "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026643",
+      "fechaEmision": "2026-12-15",
+      "fechaDespacho": "2026-12-15",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000678",
+      "nombreCliente": "VISION PANORAMICA, S.A",
+      "totalFactura": 0,
+      "docEntry": 33615,
+      "registrosApi": [
+        {
+          "DocEntry": 33615,
+          "NumeroFactura": 1026643,
+          "FechaEmision": "2026-12-15T00:00:00",
+          "FechaDespacho": "2026-12-15T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000678",
+          "NombreCliente": "VISION PANORAMICA, S.A",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-760002",
+              "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-760002",
+          "Descripcion": "CLG G-NAV REG COR 1GB ECONOMICO (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -27606,8 +27732,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-15T22:14:43.055Z",
-    "ultimoIntento": "2026-12-15T22:14:43.055Z",
+    "ultimoExito": "2026-12-16T09:51:31.093Z",
+    "ultimoIntento": "2026-12-16T09:51:31.093Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
