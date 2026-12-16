@@ -17391,6 +17391,51 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026645",
+      "fechaEmision": "2026-12-16",
+      "fechaDespacho": "2026-12-16",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000061",
+      "nombreCliente": "CONSTRUCCIONES Y SERVICIOS VIALES, S.A",
+      "totalFactura": 0,
+      "docEntry": 33617,
+      "registrosApi": [
+        {
+          "DocEntry": 33617,
+          "NumeroFactura": 1026645,
+          "FechaEmision": "2026-12-16T00:00:00",
+          "FechaDespacho": "2026-12-16T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000061",
+          "NombreCliente": "CONSTRUCCIONES Y SERVICIOS VIALES, S.A",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 84.8214,
+              "Descuento": 0,
+              "TotalLinea": 84.82
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 84.8214,
+          "Descuento": 0,
+          "TotalLinea": 84.82
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -27732,8 +27777,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-16T09:51:31.093Z",
-    "ultimoIntento": "2026-12-16T09:51:31.093Z",
+    "ultimoExito": "2026-12-16T19:41:12.509Z",
+    "ultimoIntento": "2026-12-16T19:41:12.509Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
