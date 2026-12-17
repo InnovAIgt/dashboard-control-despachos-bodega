@@ -17436,6 +17436,114 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026648",
+      "fechaEmision": "2026-12-16",
+      "fechaDespacho": "2026-12-16",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000678",
+      "nombreCliente": "VISION PANORAMICA, S.A",
+      "totalFactura": 0,
+      "docEntry": 33620,
+      "registrosApi": [
+        {
+          "DocEntry": 33620,
+          "NumeroFactura": 1026648,
+          "FechaEmision": "2026-12-16T00:00:00",
+          "FechaDespacho": "2026-12-16T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000678",
+          "NombreCliente": "VISION PANORAMICA, S.A",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026649",
+      "fechaEmision": "2026-12-16",
+      "fechaDespacho": "2026-12-16",
+      "estatus": "Cerrada",
+      "codigoCliente": "CL000001",
+      "nombreCliente": "INTELFON GUATEMALA, S.A",
+      "totalFactura": 0,
+      "docEntry": 33621,
+      "registrosApi": [
+        {
+          "DocEntry": 33621,
+          "NumeroFactura": 1026649,
+          "FechaEmision": "2026-12-16T00:00:00",
+          "FechaDespacho": "2026-12-16T00:00:00",
+          "Estatus": "Cerrada",
+          "CodigoCliente": "CL000001",
+          "NombreCliente": "INTELFON GUATEMALA, S.A",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-MLIMO1",
+              "Descripcion": "MANOS LIBRES OREJERA CON MICROFONO ORIGINAL (NUEVO GT)",
+              "Cantidad": 462,
+              "Precio": 50.32,
+              "Descuento": 0,
+              "TotalLinea": 23247.84
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-MLIMO1",
+          "Descripcion": "MANOS LIBRES OREJERA CON MICROFONO ORIGINAL (NUEVO GT)",
+          "Cantidad": 462,
+          "Precio": 50.32,
+          "Descuento": 0,
+          "TotalLinea": 23247.84
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -27777,8 +27885,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-16T19:41:12.509Z",
-    "ultimoIntento": "2026-12-16T19:41:12.509Z",
+    "ultimoExito": "2026-12-17T01:04:05.463Z",
+    "ultimoIntento": "2026-12-17T01:04:05.463Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
