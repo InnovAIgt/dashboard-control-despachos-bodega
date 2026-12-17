@@ -17544,6 +17544,69 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026650",
+      "fechaEmision": "2026-12-17",
+      "fechaDespacho": "2027-01-17",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001123",
+      "nombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33622,
+      "registrosApi": [
+        {
+          "DocEntry": 33622,
+          "NumeroFactura": 1026650,
+          "FechaEmision": "2026-12-17T00:00:00",
+          "FechaDespacho": "2027-01-17T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001123",
+          "NombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800004",
+              "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 1316.9642,
+              "Descuento": 0,
+              "TotalLinea": 1316.96
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800004",
+          "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 1316.9642,
+          "Descuento": 0,
+          "TotalLinea": 1316.96
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -27885,8 +27948,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-17T14:14:13.575Z",
-    "ultimoIntento": "2026-12-17T14:14:13.575Z",
+    "ultimoExito": "2026-12-17T19:01:25.137Z",
+    "ultimoIntento": "2026-12-17T19:01:25.137Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
