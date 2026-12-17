@@ -17394,7 +17394,7 @@
       "numeroFactura": "1026645",
       "fechaEmision": "2026-12-16",
       "fechaDespacho": "2026-12-16",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000061",
       "nombreCliente": "CONSTRUCCIONES Y SERVICIOS VIALES, S.A",
       "totalFactura": 0,
@@ -17405,7 +17405,7 @@
           "NumeroFactura": 1026645,
           "FechaEmision": "2026-12-16T00:00:00",
           "FechaDespacho": "2026-12-16T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000061",
           "NombreCliente": "CONSTRUCCIONES Y SERVICIOS VIALES, S.A",
           "tipoFactura": "Entrega completada",
@@ -27948,8 +27948,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-17T19:01:25.137Z",
-    "ultimoIntento": "2026-12-17T19:01:25.137Z",
+    "ultimoExito": "2026-12-17T22:43:25.959Z",
+    "ultimoIntento": "2026-12-17T22:43:25.959Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
