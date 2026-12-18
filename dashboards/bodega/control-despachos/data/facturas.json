@@ -15252,7 +15252,7 @@
       "numeroFactura": "1026189",
       "fechaEmision": "2026-11-03",
       "fechaDespacho": "2026-12-03",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000158",
       "nombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -15263,7 +15263,7 @@
           "NumeroFactura": 1026189,
           "FechaEmision": "2026-11-03T00:00:00",
           "FechaDespacho": "2026-12-03T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000158",
           "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -15315,7 +15315,7 @@
       "numeroFactura": "1026190",
       "fechaEmision": "2026-11-03",
       "fechaDespacho": "2026-12-03",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000158",
       "nombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -15326,7 +15326,7 @@
           "NumeroFactura": 1026190,
           "FechaEmision": "2026-11-03T00:00:00",
           "FechaDespacho": "2026-12-03T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000158",
           "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -15423,7 +15423,7 @@
       "numeroFactura": "1026193",
       "fechaEmision": "2026-11-05",
       "fechaDespacho": "2026-12-05",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000158",
       "nombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -15434,7 +15434,7 @@
           "NumeroFactura": 1026193,
           "FechaEmision": "2026-11-05T00:00:00",
           "FechaDespacho": "2026-12-05T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000158",
           "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -17097,7 +17097,7 @@
       "numeroFactura": "1026632",
       "fechaEmision": "2026-12-14",
       "fechaDespacho": "2027-01-14",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL001123",
       "nombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -17108,10 +17108,10 @@
           "NumeroFactura": 1026632,
           "FechaEmision": "2026-12-14T00:00:00",
           "FechaDespacho": "2027-01-14T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL001123",
           "NombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17160,7 +17160,7 @@
       "numeroFactura": "1026633",
       "fechaEmision": "2026-12-14",
       "fechaDespacho": "2026-12-14",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000678",
       "nombreCliente": "VISION PANORAMICA, S.A",
       "totalFactura": 0,
@@ -17171,10 +17171,10 @@
           "NumeroFactura": 1026633,
           "FechaEmision": "2026-12-14T00:00:00",
           "FechaDespacho": "2026-12-14T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000678",
           "NombreCliente": "VISION PANORAMICA, S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17237,7 +17237,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000158",
           "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17268,7 +17268,7 @@
       "numeroFactura": "1026642",
       "fechaEmision": "2026-12-15",
       "fechaDespacho": "2026-12-15",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000673",
       "nombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -17279,10 +17279,10 @@
           "NumeroFactura": 1026642,
           "FechaEmision": "2026-12-15T00:00:00",
           "FechaDespacho": "2026-12-15T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000673",
           "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17593,6 +17593,69 @@
           "Precio": 1316.9642,
           "Descuento": 0,
           "TotalLinea": 1316.96
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026653",
+      "fechaEmision": "2026-12-18",
+      "fechaDespacho": "2026-12-18",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000673",
+      "nombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33625,
+      "registrosApi": [
+        {
+          "DocEntry": 33625,
+          "NumeroFactura": 1026653,
+          "FechaEmision": "2026-12-18T00:00:00",
+          "FechaDespacho": "2026-12-18T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000673",
+          "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
         },
         {
           "Linea": 1,
@@ -27948,8 +28011,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-18T13:59:41.630Z",
-    "ultimoIntento": "2026-12-18T13:59:41.630Z",
+    "ultimoExito": "2026-12-18T18:41:12.758Z",
+    "ultimoIntento": "2026-12-18T18:41:12.758Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
