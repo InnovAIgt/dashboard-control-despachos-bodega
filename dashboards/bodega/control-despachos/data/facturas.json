@@ -16350,7 +16350,7 @@
       "numeroFactura": "1026278",
       "fechaEmision": "2026-11-24",
       "fechaDespacho": "2026-12-24",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL001142",
       "nombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
       "totalFactura": 0,
@@ -16361,7 +16361,7 @@
           "NumeroFactura": 1026278,
           "FechaEmision": "2026-11-24T00:00:00",
           "FechaDespacho": "2026-12-24T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL001142",
           "NombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
           "tipoFactura": "Entrega completada",
@@ -16548,7 +16548,7 @@
       "numeroFactura": "1026291",
       "fechaEmision": "2026-11-30",
       "fechaDespacho": "2026-12-30",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL001142",
       "nombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
       "totalFactura": 0,
@@ -16559,7 +16559,7 @@
           "NumeroFactura": 1026291,
           "FechaEmision": "2026-11-30T00:00:00",
           "FechaDespacho": "2026-12-30T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL001142",
           "NombreCliente": "INMOBILIARIA LAS ACACIAS, S.A.",
           "tipoFactura": "Entrega completada",
@@ -17665,6 +17665,51 @@
           "Precio": 0,
           "Descuento": 0,
           "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "1026654",
+      "fechaEmision": "2026-12-18",
+      "fechaDespacho": "2026-12-18",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000409",
+      "nombreCliente": "FUERZA INTEGRAL DE SEGURIDAD TOTAL, S.A",
+      "totalFactura": 0,
+      "docEntry": 33626,
+      "registrosApi": [
+        {
+          "DocEntry": 33626,
+          "NumeroFactura": 1026654,
+          "FechaEmision": "2026-12-18T00:00:00",
+          "FechaDespacho": "2026-12-18T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000409",
+          "NombreCliente": "FUERZA INTEGRAL DE SEGURIDAD TOTAL, S.A",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-260044",
+              "Descripcion": "HANDSFREE TAC-3 10W (NUEVO)",
+              "Cantidad": 7,
+              "Precio": 80.3571,
+              "Descuento": 0,
+              "TotalLinea": 562.5
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-260044",
+          "Descripcion": "HANDSFREE TAC-3 10W (NUEVO)",
+          "Cantidad": 7,
+          "Precio": 80.3571,
+          "Descuento": 0,
+          "TotalLinea": 562.5
         }
       ]
     },
@@ -28011,8 +28056,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-18T18:41:12.758Z",
-    "ultimoIntento": "2026-12-18T18:41:12.758Z",
+    "ultimoExito": "2026-12-19T01:28:49.728Z",
+    "ultimoIntento": "2026-12-19T01:28:49.728Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
