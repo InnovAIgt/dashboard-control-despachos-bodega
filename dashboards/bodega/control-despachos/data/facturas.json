@@ -16395,7 +16395,7 @@
       "numeroFactura": "1026280",
       "fechaEmision": "2026-11-26",
       "fechaDespacho": "2026-12-26",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000763",
       "nombreCliente": "CAPITAL HUMANO SOCIAL, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -16406,7 +16406,7 @@
           "NumeroFactura": 1026280,
           "FechaEmision": "2026-11-26T00:00:00",
           "FechaDespacho": "2026-12-26T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000763",
           "NombreCliente": "CAPITAL HUMANO SOCIAL, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -17516,7 +17516,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CL000001",
           "NombreCliente": "INTELFON GUATEMALA, S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17561,7 +17561,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001123",
           "NombreCliente": "ROVALLEGO INGENIERIA, SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17624,7 +17624,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000673",
           "NombreCliente": "SERVICIO DE TRANSPORTE NUEVA UNIBUS SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -17687,7 +17687,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000409",
           "NombreCliente": "FUERZA INTEGRAL DE SEGURIDAD TOTAL, S.A",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -28056,8 +28056,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-21T13:13:29.233Z",
-    "ultimoIntento": "2026-12-21T13:13:29.233Z",
+    "ultimoExito": "2026-12-21T21:40:09.167Z",
+    "ultimoIntento": "2026-12-21T21:40:09.167Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
