@@ -17715,6 +17715,51 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026655",
+      "fechaEmision": "2026-12-22",
+      "fechaDespacho": "2026-12-22",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000444",
+      "nombreCliente": "FPK SOCIEDAD ANONIMA",
+      "totalFactura": 0,
+      "docEntry": 33628,
+      "registrosApi": [
+        {
+          "DocEntry": 33628,
+          "NumeroFactura": 1026655,
+          "FechaEmision": "2026-12-22T00:00:00",
+          "FechaDespacho": "2026-12-22T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000444",
+          "NombreCliente": "FPK SOCIEDAD ANONIMA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 44.6428,
+              "Descuento": 0,
+              "TotalLinea": 44.64
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 44.6428,
+          "Descuento": 0,
+          "TotalLinea": 44.64
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -20725,6 +20770,150 @@
           "Precio": 3.16,
           "Descuento": 0,
           "TotalLinea": 3018.35
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "2000112",
+      "fechaEmision": "2026-12-22",
+      "fechaDespacho": "2026-12-22",
+      "estatus": "Abierta",
+      "codigoCliente": "CE000001",
+      "nombreCliente": "INTELFON, S.A. DE C.V",
+      "totalFactura": 0,
+      "docEntry": 33627,
+      "registrosApi": [
+        {
+          "DocEntry": 33627,
+          "NumeroFactura": 2000112,
+          "FechaEmision": "2026-12-22T00:00:00",
+          "FechaDespacho": "2026-12-22T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CE000001",
+          "NombreCliente": "INTELFON, S.A. DE C.V",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-800004",
+              "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+              "Cantidad": 100,
+              "Precio": 151.82,
+              "Descuento": 0,
+              "TotalLinea": 116203.03
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-P-800036",
+              "Descripcion": "EQUIPO TSP4-V2 NFC 4G",
+              "Cantidad": 125,
+              "Precio": 69.16,
+              "Descuento": 0,
+              "TotalLinea": 66168.83
+            },
+            {
+              "Linea": 2,
+              "CodigoArticulo": "1-P-800063",
+              "Descripcion": "EQUIPO FMT-1000 V2 NFC 4G",
+              "Cantidad": 150,
+              "Precio": 60.29,
+              "Descuento": 0,
+              "TotalLinea": 69218.95
+            },
+            {
+              "Linea": 3,
+              "CodigoArticulo": "1-P-800081",
+              "Descripcion": "EQUIPO TSP4-V1 4G SC",
+              "Cantidad": 675,
+              "Precio": 63.2,
+              "Descuento": 0,
+              "TotalLinea": 326519.64
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-800004",
+          "Descripcion": "EQUIPO FMT-1001 4G SC (NUEVO)",
+          "Cantidad": 100,
+          "Precio": 151.82,
+          "Descuento": 0,
+          "TotalLinea": 116203.03
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-P-800036",
+          "Descripcion": "EQUIPO TSP4-V2 NFC 4G",
+          "Cantidad": 125,
+          "Precio": 69.16,
+          "Descuento": 0,
+          "TotalLinea": 66168.83
+        },
+        {
+          "Linea": 2,
+          "CodigoArticulo": "1-P-800063",
+          "Descripcion": "EQUIPO FMT-1000 V2 NFC 4G",
+          "Cantidad": 150,
+          "Precio": 60.29,
+          "Descuento": 0,
+          "TotalLinea": 69218.95
+        },
+        {
+          "Linea": 3,
+          "CodigoArticulo": "1-P-800081",
+          "Descripcion": "EQUIPO TSP4-V1 4G SC",
+          "Cantidad": 675,
+          "Precio": 63.2,
+          "Descuento": 0,
+          "TotalLinea": 326519.64
+        }
+      ]
+    },
+    {
+      "pais": "GT",
+      "numeroFactura": "2000113",
+      "fechaEmision": "2026-12-22",
+      "fechaDespacho": "2026-12-22",
+      "estatus": "Abierta",
+      "codigoCliente": "CE000001",
+      "nombreCliente": "INTELFON, S.A. DE C.V",
+      "totalFactura": 0,
+      "docEntry": 33629,
+      "registrosApi": [
+        {
+          "DocEntry": 33629,
+          "NumeroFactura": 2000113,
+          "FechaEmision": "2026-12-22T00:00:00",
+          "FechaDespacho": "2026-12-22T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CE000001",
+          "NombreCliente": "INTELFON, S.A. DE C.V",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-500005",
+              "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+              "Cantidad": 50,
+              "Precio": 3.16,
+              "Descuento": 0,
+              "TotalLinea": 1209.33
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-500005",
+          "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+          "Cantidad": 50,
+          "Precio": 3.16,
+          "Descuento": 0,
+          "TotalLinea": 1209.33
         }
       ]
     },
@@ -28056,8 +28245,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-22T09:37:24.263Z",
-    "ultimoIntento": "2026-12-22T09:37:24.263Z",
+    "ultimoExito": "2026-12-22T17:12:25.793Z",
+    "ultimoIntento": "2026-12-22T17:12:25.793Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
