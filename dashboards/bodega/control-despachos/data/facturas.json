@@ -17223,7 +17223,7 @@
       "numeroFactura": "1026634",
       "fechaEmision": "2026-12-14",
       "fechaDespacho": "2026-12-28",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000158",
       "nombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
       "totalFactura": 0,
@@ -17234,7 +17234,7 @@
           "NumeroFactura": 1026634,
           "FechaEmision": "2026-12-14T00:00:00",
           "FechaDespacho": "2026-12-28T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000158",
           "NombreCliente": "POLLO CAMPERO, SOCIEDAD ANONIMA",
           "tipoFactura": "Entrega completada",
@@ -20778,7 +20778,7 @@
       "numeroFactura": "2000112",
       "fechaEmision": "2026-12-22",
       "fechaDespacho": "2026-12-22",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CE000001",
       "nombreCliente": "INTELFON, S.A. DE C.V",
       "totalFactura": 0,
@@ -20789,7 +20789,7 @@
           "NumeroFactura": 2000112,
           "FechaEmision": "2026-12-22T00:00:00",
           "FechaDespacho": "2026-12-22T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CE000001",
           "NombreCliente": "INTELFON, S.A. DE C.V",
           "tipoFactura": "Pendiente de entrega",
@@ -20877,7 +20877,7 @@
       "numeroFactura": "2000113",
       "fechaEmision": "2026-12-22",
       "fechaDespacho": "2026-12-22",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CE000001",
       "nombreCliente": "INTELFON, S.A. DE C.V",
       "totalFactura": 0,
@@ -20888,7 +20888,7 @@
           "NumeroFactura": 2000113,
           "FechaEmision": "2026-12-22T00:00:00",
           "FechaDespacho": "2026-12-22T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CE000001",
           "NombreCliente": "INTELFON, S.A. DE C.V",
           "tipoFactura": "Pendiente de entrega",
@@ -26544,6 +26544,51 @@
     },
     {
       "pais": "SV",
+      "numeroFactura": "9073779",
+      "fechaEmision": "2026-12-22",
+      "fechaDespacho": "2026-12-22",
+      "estatus": "Abierta",
+      "codigoCliente": "CL003603",
+      "nombreCliente": "4G MORALES S.A DE C.V",
+      "totalFactura": 0,
+      "docEntry": 49506,
+      "registrosApi": [
+        {
+          "DocEntry": 49506,
+          "NumeroFactura": 9073779,
+          "FechaEmision": "2026-12-22T00:00:00",
+          "FechaDespacho": "2026-12-22T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL003603",
+          "NombreCliente": "4G MORALES S.A DE C.V",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800072",
+              "Descripcion": "EQUIPO TCP-7 4G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 34,
+              "Descuento": 0,
+              "TotalLinea": 34
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800072",
+          "Descripcion": "EQUIPO TCP-7 4G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 34,
+          "Descuento": 0,
+          "TotalLinea": 34
+        }
+      ]
+    },
+    {
+      "pais": "SV",
       "numeroFactura": "9080082",
       "fechaEmision": "2026-01-08",
       "fechaDespacho": "2026-01-08",
@@ -28245,8 +28290,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-22T17:12:25.793Z",
-    "ultimoIntento": "2026-12-22T17:12:25.793Z",
+    "ultimoExito": "2026-12-22T21:56:27.232Z",
+    "ultimoIntento": "2026-12-22T21:56:27.232Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
