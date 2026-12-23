@@ -17732,7 +17732,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000444",
           "NombreCliente": "FPK SOCIEDAD ANONIMA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -20792,7 +20792,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CE000001",
           "NombreCliente": "INTELFON, S.A. DE C.V",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -28290,8 +28290,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-23T15:46:19.563Z",
-    "ultimoIntento": "2026-12-23T15:46:19.563Z",
+    "ultimoExito": "2026-12-23T20:55:34.741Z",
+    "ultimoIntento": "2026-12-23T20:55:34.741Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
