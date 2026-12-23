@@ -20891,7 +20891,7 @@
           "Estatus": "Cerrada",
           "CodigoCliente": "CE000001",
           "NombreCliente": "INTELFON, S.A. DE C.V",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -28248,7 +28248,7 @@
       "numeroFactura": "9090220",
       "fechaEmision": "2026-11-25",
       "fechaDespacho": "2026-11-25",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL001890",
       "nombreCliente": "AEROMANTENIMIENTO, S.A",
       "totalFactura": 0,
@@ -28259,7 +28259,7 @@
           "NumeroFactura": 9090220,
           "FechaEmision": "2026-11-25T00:00:00",
           "FechaDespacho": "2026-11-25T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL001890",
           "NombreCliente": "AEROMANTENIMIENTO, S.A",
           "tipoFactura": "Entrega completada",
@@ -28290,8 +28290,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-23T08:11:43.981Z",
-    "ultimoIntento": "2026-12-23T08:11:43.981Z",
+    "ultimoExito": "2026-12-23T15:46:19.563Z",
+    "ultimoIntento": "2026-12-23T15:46:19.563Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
