@@ -17777,7 +17777,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL001144",
           "NombreCliente": "ASOCIACION DE MEDICOS ESPECIALISTAS DE GUATEMALA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -26606,7 +26606,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL003603",
           "NombreCliente": "4G MORALES S.A DE C.V",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -28335,8 +28335,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-24T14:53:43.511Z",
-    "ultimoIntento": "2026-12-24T14:53:43.511Z",
+    "ultimoExito": "2026-12-24T20:21:06.051Z",
+    "ultimoIntento": "2026-12-24T20:21:06.051Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
