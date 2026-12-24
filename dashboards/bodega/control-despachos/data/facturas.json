@@ -17760,6 +17760,51 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026656",
+      "fechaEmision": "2026-12-23",
+      "fechaDespacho": "2027-01-23",
+      "estatus": "Abierta",
+      "codigoCliente": "CL001144",
+      "nombreCliente": "ASOCIACION DE MEDICOS ESPECIALISTAS DE GUATEMALA",
+      "totalFactura": 0,
+      "docEntry": 33630,
+      "registrosApi": [
+        {
+          "DocEntry": 33630,
+          "NumeroFactura": 1026656,
+          "FechaEmision": "2026-12-23T00:00:00",
+          "FechaDespacho": "2027-01-23T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL001144",
+          "NombreCliente": "ASOCIACION DE MEDICOS ESPECIALISTAS DE GUATEMALA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-500005",
+              "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+              "Cantidad": 5,
+              "Precio": 133.9285,
+              "Descuento": 0,
+              "TotalLinea": 669.64
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-500005",
+          "Descripcion": "HANDSFREE PLUG  TIPO K (DOS PINES)  - COLA DE RATON",
+          "Cantidad": 5,
+          "Precio": 133.9285,
+          "Descuento": 0,
+          "TotalLinea": 669.64
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -28290,8 +28335,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-23T20:55:34.741Z",
-    "ultimoIntento": "2026-12-23T20:55:34.741Z",
+    "ultimoExito": "2026-12-24T01:01:57.837Z",
+    "ultimoIntento": "2026-12-24T01:01:57.837Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
