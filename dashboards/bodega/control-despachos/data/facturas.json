@@ -26547,7 +26547,7 @@
       "numeroFactura": "9073755",
       "fechaEmision": "2026-12-11",
       "fechaDespacho": "2026-12-11",
-      "estatus": "Abierta",
+      "estatus": "Cerrada",
       "codigoCliente": "CL000375",
       "nombreCliente": "CLUB SALINITAS, S.A. DE C.V.",
       "totalFactura": 0,
@@ -26558,7 +26558,7 @@
           "NumeroFactura": 9073755,
           "FechaEmision": "2026-12-11T00:00:00",
           "FechaDespacho": "2026-12-11T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cerrada",
           "CodigoCliente": "CL000375",
           "NombreCliente": "CLUB SALINITAS, S.A. DE C.V.",
           "tipoFactura": "Entrega completada",
@@ -28335,8 +28335,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-30T09:58:42.702Z",
-    "ultimoIntento": "2026-12-30T09:58:42.702Z",
+    "ultimoExito": "2026-12-30T17:29:03.084Z",
+    "ultimoIntento": "2026-12-30T17:29:03.084Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
