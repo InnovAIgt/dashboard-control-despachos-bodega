@@ -17805,6 +17805,69 @@
     },
     {
       "pais": "GT",
+      "numeroFactura": "1026670",
+      "fechaEmision": "2026-12-31",
+      "fechaDespacho": "2027-01-31",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000696",
+      "nombreCliente": "COOPERATIVA DE TRANSPORTE INTEGRAL FLOMITAX, RESPONSABILIDAD LIMITA",
+      "totalFactura": 0,
+      "docEntry": 33644,
+      "registrosApi": [
+        {
+          "DocEntry": 33644,
+          "NumeroFactura": 1026670,
+          "FechaEmision": "2026-12-31T00:00:00",
+          "FechaDespacho": "2027-01-31T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000696",
+          "NombreCliente": "COOPERATIVA DE TRANSPORTE INTEGRAL FLOMITAX, RESPONSABILIDAD LIMITA",
+          "tipoFactura": "Pendiente de entrega",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800001",
+              "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 223.2142,
+              "Descuento": 0,
+              "TotalLinea": 223.21
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-730002",
+              "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 0,
+              "Descuento": 0,
+              "TotalLinea": 0
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800001",
+          "Descripcion": "EQUIPO TSP2-V1 3G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 223.2142,
+          "Descuento": 0,
+          "TotalLinea": 223.21
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-730002",
+          "Descripcion": "TIG 100MB INTELFON FLEXIPOOL NT $1.85 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 0,
+          "Descuento": 0,
+          "TotalLinea": 0
+        }
+      ]
+    },
+    {
+      "pais": "GT",
       "numeroFactura": "2000095",
       "fechaEmision": "2026-01-13",
       "fechaDespacho": "2026-02-13",
@@ -26592,7 +26655,7 @@
       "numeroFactura": "9073779",
       "fechaEmision": "2026-12-22",
       "fechaDespacho": "2026-12-22",
-      "estatus": "Abierta",
+      "estatus": "Cancelada",
       "codigoCliente": "CL003603",
       "nombreCliente": "4G MORALES S.A DE C.V",
       "totalFactura": 0,
@@ -26603,10 +26666,10 @@
           "NumeroFactura": 9073779,
           "FechaEmision": "2026-12-22T00:00:00",
           "FechaDespacho": "2026-12-22T00:00:00",
-          "Estatus": "Abierta",
+          "Estatus": "Cancelada",
           "CodigoCliente": "CL003603",
           "NombreCliente": "4G MORALES S.A DE C.V",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -28332,11 +28395,56 @@
           "TotalLinea": 126.5
         }
       ]
+    },
+    {
+      "pais": "SV",
+      "numeroFactura": "9100007",
+      "fechaEmision": "2026-12-31",
+      "fechaDespacho": "2026-12-31",
+      "estatus": "Cerrada",
+      "codigoCliente": "CL003603",
+      "nombreCliente": "4G MORALES S.A DE C.V",
+      "totalFactura": 0,
+      "docEntry": 49513,
+      "registrosApi": [
+        {
+          "DocEntry": 49513,
+          "NumeroFactura": 9100007,
+          "FechaEmision": "2026-12-31T00:00:00",
+          "FechaDespacho": "2026-12-31T00:00:00",
+          "Estatus": "Cerrada",
+          "CodigoCliente": "CL003603",
+          "NombreCliente": "4G MORALES S.A DE C.V",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "2-P-800072",
+              "Descripcion": "EQUIPO TCP-7 4G SC (USADO)",
+              "Cantidad": 1,
+              "Precio": 34,
+              "Descuento": 0,
+              "TotalLinea": 34
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "2-P-800072",
+          "Descripcion": "EQUIPO TCP-7 4G SC (USADO)",
+          "Cantidad": 1,
+          "Precio": 34,
+          "Descuento": 0,
+          "TotalLinea": 34
+        }
+      ]
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-31T10:44:45.178Z",
-    "ultimoIntento": "2026-12-31T10:44:45.178Z",
+    "ultimoExito": "2026-12-31T18:14:52.191Z",
+    "ultimoIntento": "2026-12-31T18:14:52.191Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
