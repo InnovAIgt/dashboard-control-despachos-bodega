@@ -26606,7 +26606,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL003603",
           "NombreCliente": "4G MORALES S.A DE C.V",
-          "tipoFactura": "Entrega completada",
+          "tipoFactura": "Pendiente de entrega",
           "Articulos": [
             {
               "Linea": 0,
@@ -28335,8 +28335,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-30T22:52:53.154Z",
-    "ultimoIntento": "2026-12-30T22:52:53.154Z",
+    "ultimoExito": "2026-12-31T03:10:39.066Z",
+    "ultimoIntento": "2026-12-31T03:10:39.066Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
