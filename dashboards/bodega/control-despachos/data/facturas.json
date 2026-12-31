@@ -17822,7 +17822,7 @@
           "Estatus": "Abierta",
           "CodigoCliente": "CL000696",
           "NombreCliente": "COOPERATIVA DE TRANSPORTE INTEGRAL FLOMITAX, RESPONSABILIDAD LIMITA",
-          "tipoFactura": "Pendiente de entrega",
+          "tipoFactura": "Entrega completada",
           "Articulos": [
             {
               "Linea": 0,
@@ -27903,6 +27903,222 @@
     },
     {
       "pais": "SV",
+      "numeroFactura": "9081274",
+      "fechaEmision": "2026-12-31",
+      "fechaDespacho": "2026-12-31",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000001",
+      "nombreCliente": "INTELFON, S.A. DE C.V",
+      "totalFactura": 0,
+      "docEntry": 49520,
+      "registrosApi": [
+        {
+          "DocEntry": 49520,
+          "NumeroFactura": 9081274,
+          "FechaEmision": "2026-12-31T00:00:00",
+          "FechaDespacho": "2026-12-31T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000001",
+          "NombreCliente": "INTELFON, S.A. DE C.V",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 0,
+              "CodigoArticulo": "1-P-160001",
+              "Descripcion": "CABLE USB TSP-2 V1 3G MICRO (NUEVO)",
+              "Cantidad": 6,
+              "Precio": 1.15,
+              "Descuento": 0,
+              "TotalLinea": 6.9
+            },
+            {
+              "Linea": 1,
+              "CodigoArticulo": "1-P-170001",
+              "Descripcion": "ANTENA TSP-2 V1 3G (NUEVO)",
+              "Cantidad": 70,
+              "Precio": 4.17,
+              "Descuento": 0,
+              "TotalLinea": 291.9
+            },
+            {
+              "Linea": 2,
+              "CodigoArticulo": "1-P-610006",
+              "Descripcion": "SOPORTE DE METAL PARA BASE TCR-200 4G (NUEVO)",
+              "Cantidad": 25,
+              "Precio": 2.83,
+              "Descuento": 0,
+              "TotalLinea": 70.75
+            },
+            {
+              "Linea": 3,
+              "CodigoArticulo": "N-110003",
+              "Descripcion": "BATERIA FMT-1000 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 9.14,
+              "Descuento": 0,
+              "TotalLinea": 9.14
+            },
+            {
+              "Linea": 4,
+              "CodigoArticulo": "N-120004",
+              "Descripcion": "CLIP FMT-1001 (NUEVO)",
+              "Cantidad": 2,
+              "Precio": 1.39,
+              "Descuento": 0,
+              "TotalLinea": 2.78
+            },
+            {
+              "Linea": 5,
+              "CodigoArticulo": "N-230006",
+              "Descripcion": "ANTENA GPS  BASE VEHICULAR TCR-200 (NUEVO)",
+              "Cantidad": 8,
+              "Precio": 2.24,
+              "Descuento": 0,
+              "TotalLinea": 17.92
+            },
+            {
+              "Linea": 6,
+              "CodigoArticulo": "N-280006",
+              "Descripcion": "SOPORTE METALICO TCR-200 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 1.89,
+              "Descuento": 0,
+              "TotalLinea": 1.89
+            },
+            {
+              "Linea": 7,
+              "CodigoArticulo": "N-140004",
+              "Descripcion": "BASE ESCRITORIO FMT-1001 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 7.45,
+              "Descuento": 0,
+              "TotalLinea": 7.45
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 0,
+          "CodigoArticulo": "1-P-160001",
+          "Descripcion": "CABLE USB TSP-2 V1 3G MICRO (NUEVO)",
+          "Cantidad": 6,
+          "Precio": 1.15,
+          "Descuento": 0,
+          "TotalLinea": 6.9
+        },
+        {
+          "Linea": 1,
+          "CodigoArticulo": "1-P-170001",
+          "Descripcion": "ANTENA TSP-2 V1 3G (NUEVO)",
+          "Cantidad": 70,
+          "Precio": 4.17,
+          "Descuento": 0,
+          "TotalLinea": 291.9
+        },
+        {
+          "Linea": 2,
+          "CodigoArticulo": "1-P-610006",
+          "Descripcion": "SOPORTE DE METAL PARA BASE TCR-200 4G (NUEVO)",
+          "Cantidad": 25,
+          "Precio": 2.83,
+          "Descuento": 0,
+          "TotalLinea": 70.75
+        },
+        {
+          "Linea": 3,
+          "CodigoArticulo": "N-110003",
+          "Descripcion": "BATERIA FMT-1000 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 9.14,
+          "Descuento": 0,
+          "TotalLinea": 9.14
+        },
+        {
+          "Linea": 4,
+          "CodigoArticulo": "N-120004",
+          "Descripcion": "CLIP FMT-1001 (NUEVO)",
+          "Cantidad": 2,
+          "Precio": 1.39,
+          "Descuento": 0,
+          "TotalLinea": 2.78
+        },
+        {
+          "Linea": 5,
+          "CodigoArticulo": "N-230006",
+          "Descripcion": "ANTENA GPS  BASE VEHICULAR TCR-200 (NUEVO)",
+          "Cantidad": 8,
+          "Precio": 2.24,
+          "Descuento": 0,
+          "TotalLinea": 17.92
+        },
+        {
+          "Linea": 6,
+          "CodigoArticulo": "N-280006",
+          "Descripcion": "SOPORTE METALICO TCR-200 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 1.89,
+          "Descuento": 0,
+          "TotalLinea": 1.89
+        },
+        {
+          "Linea": 7,
+          "CodigoArticulo": "N-140004",
+          "Descripcion": "BASE ESCRITORIO FMT-1001 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 7.45,
+          "Descuento": 0,
+          "TotalLinea": 7.45
+        }
+      ]
+    },
+    {
+      "pais": "SV",
+      "numeroFactura": "9081275",
+      "fechaEmision": "2026-12-31",
+      "fechaDespacho": "2027-01-31",
+      "estatus": "Abierta",
+      "codigoCliente": "CL000001",
+      "nombreCliente": "INTELFON, S.A. DE C.V",
+      "totalFactura": 0,
+      "docEntry": 49521,
+      "registrosApi": [
+        {
+          "DocEntry": 49521,
+          "NumeroFactura": 9081275,
+          "FechaEmision": "2026-12-31T00:00:00",
+          "FechaDespacho": "2027-01-31T00:00:00",
+          "Estatus": "Abierta",
+          "CodigoCliente": "CL000001",
+          "NombreCliente": "INTELFON, S.A. DE C.V",
+          "tipoFactura": "Entrega completada",
+          "Articulos": [
+            {
+              "Linea": 3,
+              "CodigoArticulo": "N-110004",
+              "Descripcion": "BATERIA FMT-1001 (NUEVO)",
+              "Cantidad": 1,
+              "Precio": 11.29,
+              "Descuento": 0,
+              "TotalLinea": 11.29
+            }
+          ]
+        }
+      ],
+      "detalleArticulos": [
+        {
+          "Linea": 3,
+          "CodigoArticulo": "N-110004",
+          "Descripcion": "BATERIA FMT-1001 (NUEVO)",
+          "Cantidad": 1,
+          "Precio": 11.29,
+          "Descuento": 0,
+          "TotalLinea": 11.29
+        }
+      ]
+    },
+    {
+      "pais": "SV",
       "numeroFactura": "9090118",
       "fechaEmision": "2026-06-18",
       "fechaDespacho": "2026-07-30",
@@ -28443,8 +28659,8 @@
     }
   ],
   "meta": {
-    "ultimoExito": "2026-12-31T18:14:52.191Z",
-    "ultimoIntento": "2026-12-31T18:14:52.191Z",
+    "ultimoExito": "2026-12-31T23:38:22.283Z",
+    "ultimoIntento": "2026-12-31T23:38:22.283Z",
     "intervaloMin": 5,
     "fuente": "API",
     "error": null
